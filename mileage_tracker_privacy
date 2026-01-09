@@ -1,0 +1,137 @@
+# Privacy Policy
+
+**Last updated**: 9 Janurary, 2026
+
+## Introduction
+
+Genwei LI ("we", "our", or "us") operates the Mileage Tracker mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App.
+
+## Information We Collect
+
+### Location Data
+The App may request access to your device's location services for the following purposes:
+- Automatic mileage tracking features (optional)
+- Enhanced trip recording functionality
+
+**Important**: Location data is stored locally on your device only and is NOT transmitted to our servers or any third parties.
+
+### Mileage Entry Data
+The App stores the following information locally on your device:
+- Trip distance (miles/kilometers)
+- Trip date and time
+- Trip type (Business or Personal)
+- Optional notes you add to trips
+- Created timestamp
+
+### No Account Required
+The App does not require you to create an account or provide any personal identification information.
+
+## How We Use Your Information
+
+All data collected by the App is:
+- Stored locally on your device using Room Database
+- Used solely to provide mileage tracking functionality
+- Accessible only to you through the App
+- Exportable by you in CSV format
+
+We DO NOT:
+- Collect or transmit your data to our servers
+- Share your data with third parties
+- Use your data for advertising purposes
+- Track your usage across other apps or websites
+
+## Data Export and Sharing
+
+You can export your mileage data as a CSV file at any time through the App's export feature. When you export data:
+- You control where the CSV file is saved or shared
+- The exported file may contain all your mileage entries
+- You are responsible for securing the exported file
+- We do not have access to exported files
+
+## Third-Party Services
+
+### Google Play Services
+The App uses Google Play Services for core Android functionality. Google Play Services may collect certain device information. Please refer to [Google's Privacy Policy](https://policies.google.com/privacy) for more information.
+
+### Optional Google Sheets Integration
+If you choose to use the optional Google Sheets sync feature:
+- You will be prompted to grant permission to your Google account
+- Your mileage data will be sent to your personal Google Sheets
+- This feature is entirely optional and disabled by default
+- We do not have access to your Google account or data
+- Refer to [Google's Privacy Policy](https://policies.google.com/privacy) for how Google handles your data
+
+## Data Storage and Security
+
+- All app data is stored locally on your device using encrypted Room Database
+- We implement appropriate security measures to protect your data
+- Your data remains on your device unless you explicitly export or sync it
+- We do not have access to your device or data
+
+## Data Retention and Deletion
+
+- Data remains on your device until you delete the app or manually clear app data
+- To delete all data: Clear app data in your device's Settings → Apps → Mileage Tracker → Storage → Clear Data
+- Uninstalling the app will remove all stored data from your device
+- We cannot recover deleted data as it is stored only on your device
+
+## Children's Privacy
+
+The App does not knowingly collect personal information from children under 13. The App is intended for use by adults who need to track mileage for business or personal purposes.
+
+## Permissions Explained
+
+The App may request the following permissions:
+
+### Location Permission (Optional)
+- **Purpose**: To automatically track trips and calculate mileage
+- **When requested**: Only if you enable automatic tracking features
+- **Can be denied**: Yes, the App works without location access for manual entry
+
+### Storage Permission
+- **Purpose**: To save and export CSV files of your mileage data
+- **When requested**: When you use the export feature
+- **Can be denied**: Yes, but you won't be able to export data
+
+### Internet Permission
+- **Purpose**: Only for optional Google Sheets sync feature
+- **When used**: Only if you enable Google Sheets integration
+- **Data transmission**: Only to your personal Google Sheets, if enabled
+
+### Notifications Permission (Android 13+)
+- **Purpose**: To notify you about ongoing trip tracking (if enabled)
+- **When requested**: If you enable automatic tracking features
+- **Can be denied**: Yes, but you won't receive tracking notifications
+
+## Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time. We will notify you of any changes by:
+- Posting the new Privacy Policy on this page
+- Updating the "Last updated" date
+- Notifying users through the App (for significant changes)
+
+You are advised to review this Privacy Policy periodically for any changes.
+
+## Contact Us
+
+If you have any questions about this Privacy Policy, please contact us:
+
+- **Email**: genwei.li@outlook.com
+- **Website**: n/a
+
+## Your Rights
+
+Depending on your location, you may have the following rights:
+- **Right to access**: Request a copy of your data (use the CSV export feature)
+- **Right to deletion**: Delete all your data (clear app data or uninstall)
+- **Right to rectification**: Edit or correct your data (use the App's edit feature)
+- **Right to data portability**: Export your data in CSV format
+
+Since all data is stored locally on your device, you have full control over your data at all times.
+
+## Compliance
+
+This Privacy Policy is designed to comply with:
+- General Data Protection Regulation (GDPR)
+- California Consumer Privacy Act (CCPA)
+- Google Play's data disclosure requirements
